@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayrton &amp; Raynara | Nosso Casamento</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu de Navegação -->
+  <nav class="nav-bar">
+    <a href="#historia">História</a>
+    <a href="#local">Localização</a>
+    <a href="#orientacoes">Orientações</a>
+    <a href="#galeria">Fotos</a>
+    <a href="#rsvp">Confirmar Presença</a>
+    <a href="#presentes">Presentes</a>
+    <a href="#jogo">🎮 Jogo dos Noivos</a>
+  </nav>
+
+  <!-- Capa Principal com Contagem Regressiva -->
+  <header class="hero">
+    <p class="tagline">VAMOS NOS CASAR</p>
+    <h1 class="nomes-casal">Ayrton &amp; Raynara</h1>
+    <p class="data-casamento">21 de Março de 2027 • 17:00h</p>
+
+    <div class="contador" id="contador">
+      <div class="bloco-tempo"><span id="dias">00</span><label>Dias</label></div>
+      <div class="bloco-tempo"><span id="horas">00</span><label>Horas</label></div>
+      <div class="bloco-tempo"><span id="minutos">00</span><label>Min</label></div>
+      <div class="bloco-tempo"><span id="segundos">00</span><label>Seg</label></div>
+    </div>
+  </header>
+
+  <!-- História -->
+  <section class="secao" id="historia">
+    <h2>Nossa História</h2>
+    <div class="divisor"></div>
+    <p class="texto-destaque">
+      Com o coração cheio de alegria e guiados pelo amor e pela fé, convidamos você para celebrar o início do nosso sacramento e de uma vida inteira juntos.
+    </p>
+  </section>
+
+  <!-- Localização -->
+  <section class="secao secao-alt" id="local">
+    <h2>Cerimônia &amp; Recepção</h2>
+    <div class="divisor"></div>
+    
+    <div class="cards-duplos">
+      <div class="card-info">
+        <span class="icone-card">⛪</span>
+        <h3>Cerimônia Religiosa</h3>
+        <p class="hora-destaque">17:00h (Pontual)</p>
+        <p class="nome-espaco">Igreja Nossa Senhora das Graças</p>
+        <p class="end-espaco">R. Criptonita, 153 - Mauazinho, Manaus - AM</p>
+        <a href="https://maps.app.goo.gl/wRTGkKDAzTViZbXZ9" target="_blank" class="btn-rota">Abrir no GPS / Maps</a>
+      </div>
+
+      <div class="card-info">
+        <span class="icone-card">🥂</span>
+        <h3>Recepção &amp; Comemoração</h3>
+        <p class="hora-destaque">Logo após a cerimônia</p>
+        <p class="nome-espaco">Espaço em frente à Igreja</p>
+        <p class="end-espaco">Sem necessidade de deslocamento por veículo</p>
+        <a href="https://maps.app.goo.gl/wRTGkKDAzTViZbXZ9" target="_blank" class="btn-rota">Ver Localização</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Orientações aos Convidados -->
+  <section class="secao" id="orientacoes">
+    <h2>Orientações com Carinho</h2>
+    <div class="divisor"></div>
+
+    <div class="cards-duplos">
+      <div class="card-dica">
+        <div class="cabecalho-dica">
+          <span class="icone-dica">👗👔</span>
+          <h3>Traje &amp; Cores</h3>
+        </div>
+        <p>Preparamos um ambiente especial e harmonioso para o grande dia:</p>
+        <ul class="lista-dicas">
+          <li><strong>Traje Sugerido:</strong> Esporte Fino / Passeio Completo.</li>
+          <li><strong class="destaque-alerta">Cores Reservadas:</strong> <strong>Branco</strong> (exclusivo da noiva) e <strong>Azul Serenity</strong> (exclusivo das madrinhas). Pedimos gentilmente que evitem essas tonalidades.</li>
+          <li><strong>Chegada:</strong> Por favor, chegue com <strong>30 minutos de antecedência</strong> (16:30h) para se acomodar com calma antes do início da celebração.</li>
+        </ul>
+      </div>
+
+      <div class="card-dica">
+        <div class="cabecalho-dica">
+          <span class="icone-dica">📸🕊️</span>
+          <h3>Para Uma Cerimônia Harmoniosa</h3>
+        </div>
+        <ul class="lista-dicas">
+          <li><strong>Convidado não convida:</strong> Nossos convites são individuais e intransferíveis.</li>
+          <li><strong>Aproveite o Momento:</strong> Teremos fotógrafo oficial. Guarde o celular e viva o instante conosco!</li>
+          <li><strong>Sem Flash:</strong> Não utilize fotos com flash durante a celebração.</li>
+          <li><strong>Corredor Livre:</strong> Não fique no corredor durante o cortejo de entrada para não obstruir a passagem ou atrapalhar as fotos oficiais.</li>
+          <li><strong>Atenção com os Pequenos:</strong> Mantenha as crianças pequenas ao seu lado durante toda a cerimônia.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Fotos (14 fotos) -->
+  <section class="secao secao-alt" id="galeria">
+    <h2>Nossos Momentos</h2>
+    <div class="divisor"></div>
+    <p class="subtitulo">Registros do casal rumo ao altar</p>
+
+    <div class="grid-galeria">
+      <div class="item-foto"><img src="fotos/foto1.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto2.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto3.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto4.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto5.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto6.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto7.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto8.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto9.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto10.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto11.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto12.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto13.jpeg" alt="Ayrton &amp; Raynara"></div>
+      <div class="item-foto"><img src="fotos/foto14.jpeg" alt="Ayrton &amp; Raynara"></div>
+    </div>
+  </section>
+
+  <!-- Confirmação de Presença (RSVP) -->
+  <section class="secao" id="rsvp">
+    <h2>Confirmação de Presença</h2>
+    <div class="divisor"></div>
+    <p class="subtitulo">Por favor, confirme sua presença para organizarmos tudo com carinho.</p>
+
+    <form id="formRsvp" class="form-container">
+      <div class="campo">
+        <label for="destinatarioNoivo">Enviar confirmação para:</label>
+        <select id="destinatarioNoivo">
+          <option value="5592985125839">Raynara (Noiva)</option>
+          <option value="5592984465636">Ayrton (Noivo)</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="nomeConvidado">Seu nome completo:</label>
+        <input type="text" id="nomeConvidado" placeholder="Ex: João da Silva" required>
+      </div>
+
+      <div class="campo">
+        <label for="qtdPessoas">Quantas pessoas com você?</label>
+        <select id="qtdPessoas">
+          <option value="Apenas eu">Apenas eu</option>
+          <option value="2 pessoas">2 pessoas</option>
+          <option value="3 pessoas">3 pessoas</option>
+          <option value="4 pessoas">4 pessoas</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="restricaoAlimentar">Restrição alimentar (opcional):</label>
+        <input type="text" id="restricaoAlimentar" placeholder="Ex: Intolerância a lactose, frutos do mar...">
+      </div>
+
+      <button type="submit" class="btn-destaque">Confirmar no WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Lista de Presentes & Pix -->
+  <section class="secao secao-alt" id="presentes">
+    <h2>Lista de Presentes</h2>
+    <div class="divisor"></div>
+    
+    <div class="sugestoes-presentes">
+      <div class="item-presente">
+        <span>🛏️</span>
+        <h4>Cama, Mesa e Banho</h4>
+        <p>Jogos de lençol, toalhas de banho e acessórios para o lar.</p>
+      </div>
+      <div class="item-presente">
+        <span>🔧</span>
+        <h4>Ferramentas para o Noivo</h4>
+        <p>Conjuntos de ferramentas manuais ou elétricas para a nova casa.</p>
+      </div>
+    </div>
+
+    <div class="box-pix-card">
+      <div class="badge-pix">Contribuição Espontânea via Pix</div>
+      <p class="obs-pix">Se preferir nos presentear com uma contribuição:</p>
+      
+      <div class="linha-chave">
+        <span id="chavePixExibicao">021.992.542-45 (CPF)</span>
+        <span id="chavePixLimpa" style="display:none;">02199254245</span>
+        <button id="btnCopiarPix" type="button">Copiar Chave</button>
+      </div>
+      
+      <p class="titular-pix"><strong>Favorecido:</strong> Ayrton Duarte Medeiros</p>
+      <p class="titular-pix"><strong>Instituição:</strong> Nu Pagamentos S.A. (Nubank)</p>
+    </div>
+  </section>
+
+  <!-- Jogo Interativo Ajustado -->
+  <section class="secao" id="jogo">
+    <h2>🎮 Jogo Interativo: Corrida dos Noivos</h2>
+    <div class="divisor"></div>
+    <p class="subtitulo">
+      <strong>Divirta-se com o nosso minijogo!</strong> Ajude os noivos a desviarem dos imprevistos a caminho do altar. 
+      Pressione a <strong>Barra de Espaço</strong> no computador ou toque no botão <strong>Pular</strong> no celular.
+    </p>
+
+    <div class="arcade-box">
+      <div class="placar-linha">
+        <span>Pontos: <strong id="placarAtual">0</strong></span>
+        <span>Recorde: <strong id="recorde">0</strong></span>
+      </div>
+      
+      <canvas id="gameCanvas" width="600" height="200"></canvas>
+      
+      <div class="game-controles">
+        <button id="btnPulo" class="btn-game">🕹️ Pular</button>
+        <button id="btnReiniciar" class="btn-game btn-game-alt">🔄 Reiniciar Jogo</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Ayrton &amp; Raynara • 21.03.2027 • Manaus - AM</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
